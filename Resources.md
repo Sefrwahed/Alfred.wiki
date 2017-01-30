@@ -10,6 +10,7 @@ Here we are going to list the learning resources that may help us with the proje
 ## Neural Networks
 - [Paper on CNN for sentence classification](https://arxiv.org/abs/1408.5882)
 - [Implementation of the paper above](https://github.com/yoonkim/CNN_sentence)
+- [Very deep CNN](https://arxiv.org/abs/1606.01781v2)
 
 ## Deep Learning
 - 
